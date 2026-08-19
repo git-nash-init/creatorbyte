@@ -1,5 +1,9 @@
 # CreatorByte
 
+## Preview
+
+<img src="./preview.png" alt="Preview screenshot" width="1200" />
+
 **Make money doing what you love.** The creator monetization platform behind [creatorbyte.in](https://creatorbyte.in).
 
 Frontend built with **Next.js (App Router) + React + TypeScript**, styled with **Material 3** via Google's official [Material Web](https://github.com/material-components/material-web) components, themed to the CreatorByte brand (warm cream surfaces, near-black, friendly blue, Fredoka + DM Sans).
