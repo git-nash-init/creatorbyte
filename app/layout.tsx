@@ -3,6 +3,7 @@ import { Fredoka, DM_Sans } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme/ThemeProvider";
 import { MaterialProvider } from "@/components/md/MaterialProvider";
+import { TimeMachineScroll } from "@/components/TimeMachineScroll";
 
 const fredoka = Fredoka({
   variable: "--font-fredoka",
@@ -45,6 +46,7 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-full">
+        <TimeMachineScroll />
         <ThemeProvider>
           <MaterialProvider>{children}</MaterialProvider>
         </ThemeProvider>
